@@ -10,7 +10,7 @@
     "eject": "react-app-rewired eject"
   },
   "devDependencies": {
-    "@twilio/flex-ui": "1.1.0",
+    "@twilio/flex-ui": "2.16.0",
     "react-app-rewire-flex-plugin": "1.1.1",
     "react-app-rewired": "^1.6.2"
   },
